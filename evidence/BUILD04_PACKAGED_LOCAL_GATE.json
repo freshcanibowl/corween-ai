@@ -1,0 +1,10 @@
+{
+  "schema": "corween-build04-package-v1",
+  "local_regression_tests": 138,
+  "local_regression_pass": true,
+  "red_acceptance_tests": 8,
+  "red_acceptance_failures": 6,
+  "kiro_native": "PENDING",
+  "provenance": "PENDING",
+  "package_file_count": 181
+}

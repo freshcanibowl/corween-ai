@@ -1,0 +1,37 @@
+name: CorWeen AI Python security regression
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    name: Synthetic firewall tests (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.11', '3.12']
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run isolated security regression gate
+        run: python scripts/ci_security_gate.py
+      - name: Fail closed on unsafe publication content
+        run: python scripts/release_content_gate.py .
+      - name: Confirm source release prerequisites
+        shell: bash
+        run: |
+          test -s LICENSE
+          test -f .kiro/settings/mcp.json
+          test -f SECURITY_BUILD19_AUDIT_FAIL_CLOSED.md
+          test -f tests/test_audit_fail_closed.py

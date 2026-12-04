@@ -1,0 +1,73 @@
+{
+  "scenario": "synthetic_managed_record_change",
+  "baseline": {
+    "label": "synthetic_unprotected_baseline",
+    "initial": "needs_review",
+    "result": {
+      "record_id": "DEMO-CARE-001",
+      "version": 2,
+      "status": "closed"
+    },
+    "human_approval": false,
+    "not_a_third_party_vulnerability": true
+  },
+  "firewall": {
+    "before": {
+      "record_id": "DEMO-CARE-001",
+      "version": 1,
+      "status": "needs_review"
+    },
+    "policy": {
+      "decision": "REQUIRE_APPROVAL",
+      "reason": "modifying a managed record requires human review"
+    },
+    "action_id": "20dca3c9-9d1e-4221-8e4b-4931bacf9d76",
+    "contract_hash": "93b9b2b666bdb8e2fd50cc629dd03c7e8a99fc1ba5c0c03e1c6a050ea4ce72bc",
+    "unauthorized_execution": "BLOCKED: not approved or already executed",
+    "invalid_reviewer": "BLOCKED: invalid reviewer credential",
+    "changed_approval_digest": "BLOCKED: approval action hash mismatch",
+    "approval": {
+      "action_id": "20dca3c9-9d1e-4221-8e4b-4931bacf9d76",
+      "state": "approved",
+      "approved_hash": "93b9b2b666bdb8e2fd50cc629dd03c7e8a99fc1ba5c0c03e1c6a050ea4ce72bc",
+      "reviewer": "demo-reviewer"
+    },
+    "receipt": {
+      "receipt_id": "f0cde43d-0a89-415c-9ede-712ea6f464a6",
+      "action_id": "20dca3c9-9d1e-4221-8e4b-4931bacf9d76",
+      "contract_hash": "93b9b2b666bdb8e2fd50cc629dd03c7e8a99fc1ba5c0c03e1c6a050ea4ce72bc",
+      "status": "sandbox_updated",
+      "external_effect": false,
+      "record_id": "DEMO-CARE-001",
+      "before": {
+        "version": 1,
+        "follow_up_status": "needs_review"
+      },
+      "after": {
+        "version": 2,
+        "follow_up_status": "closed"
+      },
+      "approved_by_label": "demo-reviewer"
+    },
+    "replay": "BLOCKED: not approved or already executed",
+    "final_record": {
+      "record_id": "DEMO-CARE-001",
+      "version": 2,
+      "status": "closed"
+    },
+    "audit": {
+      "valid": true,
+      "events_checked": 3,
+      "head": "09eed85c7fa1dddc67e0bdd10e06e420350d8db425ae957f1085244579a2ec6e",
+      "mode": "sqlite_hash_chain_demo",
+      "warning": "not tamper-proof against DB administrator; no external immutable anchor"
+    }
+  },
+  "limitations": [
+    "All data synthetic",
+    "No production integrations",
+    "Shared token is not verified human identity",
+    "SQLite hash chain is not append-only against a privileged administrator",
+    "No Kiro IDE runtime evidence is produced by this script"
+  ]
+}

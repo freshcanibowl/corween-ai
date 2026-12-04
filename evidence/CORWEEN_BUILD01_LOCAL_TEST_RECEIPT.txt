@@ -1,0 +1,23 @@
+127.0.0.1 - - [12/Nov/2026 21:32:02] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:32:02] "GET /static/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:32:02] "GET /static/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:32:02] "POST /requests HTTP/1.1" 201 -
+127.0.0.1 - - [12/Nov/2026 21:32:02] "POST /requests/d40f6775-1c00-43fc-ae4c-1856a9855f36/approve HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:32:02] "POST /requests HTTP/1.1" 201 -
+127.0.0.1 - - [12/Nov/2026 21:32:02] "POST /requests/8a55a211-b5b6-4a37-b4da-7f7eb57744b2/reject HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:32:02] "GET /audit HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:32:02] "GET /audit/verify HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:32:02] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:32:02] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:32:06] "POST /managed/actions/1830a5d8-5787-496a-b281-e08d39dfbe60/approve HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:32:06] "GET /managed/record HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:32:07] "POST /trusted/actions/1ddcb48d-f333-4c92-b25b-e15e5d9da5bd/approve HTTP/1.1" 400 -
+127.0.0.1 - - [12/Nov/2026 21:32:07] "POST /trusted/actions/1ddcb48d-f333-4c92-b25b-e15e5d9da5bd/approve HTTP/1.1" 200 -
+----------------------------------------------------------------------
+Ran 120 tests in 15.821s
+
+OK
+BUILD07_MCP_SUBPROCESS_GATE=PASS
+KIRO_IDE_GATE=PENDING
+
+Source: local Linux sandbox python -m unittest discover -s tests -q. Does NOT verify Kiro/Windows.

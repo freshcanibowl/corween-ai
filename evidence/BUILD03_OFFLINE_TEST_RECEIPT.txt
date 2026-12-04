@@ -1,0 +1,32 @@
+Date: 2026-10-31
+test_concurrent_approve_single_effect (test_build02.Build02Tests.test_concurrent_approve_single_effect) ... ok
+test_create_retry_is_idempotent (test_build02.Build02Tests.test_create_retry_is_idempotent) ... ok
+test_failure_is_fail_closed (test_build02.Build02Tests.test_failure_is_fail_closed) ... ok
+test_invalid_keys (test_build02.Build02Tests.test_invalid_keys) ... ok
+test_key_conflict_rejected (test_build02.Build02Tests.test_key_conflict_rejected) ... ok
+test_property_transitions_generated (test_build02.Build02Tests.test_property_transitions_generated) ... ok
+test_receipt_is_synthetic (test_build02.Build02Tests.test_receipt_is_synthetic) ... ok
+test_rejected_never_calls_tool (test_build02.Build02Tests.test_rejected_never_calls_tool) ... ok
+test_same_key_different_owner_allowed (test_build02.Build02Tests.test_same_key_different_owner_allowed) ... ok
+test_snapshot_not_mutable (test_build02.Build02Tests.test_snapshot_not_mutable) ... ok
+test_tamper_head_detected (test_build02.Build02Tests.test_tamper_head_detected) ... ok
+test_wrong_actor_leaves_state_unchanged (test_build02.Build02Tests.test_wrong_actor_leaves_state_unchanged) ... ok
+test_authorized_approval (test_engine.DemoTests.test_authorized_approval) ... ok
+test_duplicate_approval_blocked (test_engine.DemoTests.test_duplicate_approval_blocked) ... ok
+test_empty_rejected (test_engine.DemoTests.test_empty_rejected) ... ok
+test_event_hash_chain (test_engine.DemoTests.test_event_hash_chain) ... ok
+test_initial_state (test_engine.DemoTests.test_initial_state) ... ok
+test_no_external_effect (test_engine.DemoTests.test_no_external_effect) ... ok
+test_reject_blocks_execution (test_engine.DemoTests.test_reject_blocks_execution) ... ok
+test_tamper_detected (test_engine.DemoTests.test_tamper_detected) ... ok
+test_unknown_id_rejected (test_engine.DemoTests.test_unknown_id_rejected) ... ok
+test_wrong_actor_blocked (test_engine.DemoTests.test_wrong_actor_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.015s
+
+OK
+
+Kiro runtime execution: NOT TESTED
+Hook active: NO
+GitHub repository creation: NOT DONE

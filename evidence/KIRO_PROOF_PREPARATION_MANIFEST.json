@@ -1,0 +1,13 @@
+{
+  "source": "CoAi_P0_Audit_Timeline_100Tests.zip",
+  "new_files": [
+    "scripts/native_evidence.py",
+    "scripts/Prepare-Kiro-Native.ps1",
+    "scripts/Kiro-Native-Gate.ps1",
+    "tests/test_native_evidence.py",
+    "docs/KIRO_NATIVE_EXECUTION_PLAYBOOK.md"
+  ],
+  "test_result": "107/107 PASS local only",
+  "kiro_actual_runtime": "PENDING",
+  "remote_source": "PENDING"
+}

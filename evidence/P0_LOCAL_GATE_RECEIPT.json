@@ -1,0 +1,28 @@
+{
+  "artifact": "CoAi P0 Trusted Execution — local remediation",
+  "evidence_class": "local_tool_execution",
+  "test_count": 64,
+  "test_status": "PASS",
+  "test_command": "python -m unittest discover -s tests -q",
+  "cross_process_test": "tests/test_p0_trusted.py::TrustedTests.test_cross_process_mcp_http_approval_and_execute",
+  "verified_scope": [
+    "MCP child process + HTTP local approval SQLite shared state",
+    "one-time sandbox execution",
+    "bad token and wrong digest rejection",
+    "expiry rejection",
+    "concurrent exactly-once",
+    "audit hash-chain basic tamper detection"
+  ],
+  "unverified": [
+    "Kiro IDE runtime",
+    "Kiro Hook trigger",
+    "Kiro Spec-driven edits",
+    "public GitHub commit",
+    "public integrated browser demo",
+    "real identity provider",
+    "cryptographically immutable audit",
+    "Devpost submission"
+  ],
+  "security_boundary": "synthetic local-only; shared capability token not human identity; external_effect=false",
+  "ship_decision": "NO_GO"
+}

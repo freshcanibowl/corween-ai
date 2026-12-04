@@ -1,0 +1,6 @@
+{
+  "aaf/reviewer.py": "8f5fc1ae5ee6752850d7cf364f65e8bbd100bb0b8ce5f5d04be105febb76ee2a",
+  "aaf/managed_record.py": "25613036242a301e4a7fbfc6b6d92bb33e2ded2e52606478c83a5d69cce9e24c",
+  "tests/test_reviewer_ui.py": "71e67638c100ae53706d7f1e5943b73b7bd3d8c0833b433648cf32f381518786",
+  "evidence/REVIEWER_UI_TEST_OUTPUT.txt": "875f941c029985357edf9b611994d73ecde04272e161142ee67f1a26a93b4dff"
+}

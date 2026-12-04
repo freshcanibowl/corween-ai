@@ -1,0 +1,17 @@
+test_authorized_approval (test_engine.DemoTests.test_authorized_approval) ... ok
+test_duplicate_approval_blocked (test_engine.DemoTests.test_duplicate_approval_blocked) ... ok
+test_empty_rejected (test_engine.DemoTests.test_empty_rejected) ... ok
+test_event_hash_chain (test_engine.DemoTests.test_event_hash_chain) ... ok
+test_initial_state (test_engine.DemoTests.test_initial_state) ... ok
+test_no_external_effect (test_engine.DemoTests.test_no_external_effect) ... ok
+test_reject_blocks_execution (test_engine.DemoTests.test_reject_blocks_execution) ... ok
+test_tamper_detected (test_engine.DemoTests.test_tamper_detected) ... ok
+test_unknown_id_rejected (test_engine.DemoTests.test_unknown_id_rejected) ... ok
+test_wrong_actor_blocked (test_engine.DemoTests.test_wrong_actor_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK
+Exit code: 0
+Note: executed in isolated build container, not on user Windows or Kiro.

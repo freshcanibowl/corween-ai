@@ -1,0 +1,129 @@
+KIRO SPEC/AGENT WORKFLOW SESSION RECORD — Timeline kind filter
+Date: 2026-12-05
+Session: Kiro IDE, agent-driven (this transcript was reconstructed from the live
+session by the agent that performed the work; raw client transcript export is
+not available from the IDE build in use, so this file is the agent's own
+faithful record of every step and command, in order, with actual outputs).
+
+WORKFLOW: spec-first, red-first acceptance contract, scoped patch, full
+regression, offline verification of hook + MCP, evidence export.
+
+----------------------------------------------------------------------
+STEP 0 — Scope agreement (spec phase)
+----------------------------------------------------------------------
+Task as given by the user (verbatim summary):
+- kiro_tasks/acceptance/test_timeline_filter_acceptance.py is an intentionally
+  RED contract (8 tests, 2 passing).
+- Implement `kind` query-parameter filtering for the /timeline endpoint in
+  aaf/reviewer.py ReviewerHandler.do_GET.
+- kind in {proposed, approved, executed} only; repeated kind -> 400; invalid
+  or empty kind -> 400.
+- Filtering must happen after firewall.audit_timeline(aid) full global hash
+  chain validation; chain failure still 409; no kind value can bypass it.
+- Selected filter must keep kind=<value> navigation links; empty result shows
+  "no matching events" message.
+- No kind parameter = current behavior (all events).
+- Do NOT modify tests.
+- Done = acceptance 8/8 PASS AND tests/ regression all OK (158 items).
+
+STEP 1 — Read the contract (requirements analysis)
+----------------------------------------------------------------------
+Read kiro_tasks/acceptance/test_timeline_filter_acceptance.py in full.
+Key assertions mapped:
+1. test_proposed_filter_only_proposal_event: 'proposed' present,
+   '<h3>approved · event' absent, 'kind=proposed' must appear in page.
+2. test_approved_filter_omits_proposed_event: '<h3>approved · event' present,
+   '<h3>proposed · event' absent.
+3. test_executed_filter_omits_other_events: only executed event shown.
+4. test_empty_approved_filter_has_accessible_message: body (lowercased)
+   contains 'no matching events'.
+5. test_unknown_filter_is_http_400: kind='DROP TABLE events' -> HTTP 400.
+6. test_duplicated_filter_is_http_400: kind=approved&kind=executed -> 400.
+7. test_default_without_filter_still_shows_all_events: no kind = all events.
+8. test_filter_must_validate_full_chain_before_selection: tampered ledger +
+   valid kind -> HTTP 409.
+
+STEP 2 — Baseline (RED confirmation)
+----------------------------------------------------------------------
+Command: py -3 -m unittest discover -s kiro_tasks/acceptance -p "test_*.py" -v
+Result: Ran 8 tests, FAILED (failures=6).
+Passing before implementation: test_default_without_filter_still_shows_all_events,
+test_filter_must_validate_full_chain_before_selection.
+Failing: proposed/approved/executed selection, empty-result message,
+unknown-filter 400, duplicated-filter 400.
+
+STEP 3 — Implementation (scoped patch, one file: aaf/reviewer.py)
+----------------------------------------------------------------------
+Change site: ReviewerHandler.do_GET, /timeline branch only.
+- Query parsing switched to parse_qs(u.query, keep_blank_values=True) so an
+  explicit empty value (kind=) is visible and rejected instead of silently
+  dropped. action_id validation unchanged.
+- kind validation: if 'kind' key present, exactly one value allowed
+  (len(values)!=1 -> 400 'Duplicate kind parameter'); value must be in
+  ('proposed','approved','executed') else 400 'Invalid kind filter'.
+- firewall.audit_timeline(aid) then runs; GateError -> 404;
+  timeline['chain_valid'] false -> 409. This integrity gate executes before
+  any event selection, so no kind value can bypass it.
+- events filtered by ev['kind'] == kind when kind is not None.
+- Empty filtered result renders: "No matching events for this filter."
+  (contains the exact accessible phrase 'no matching events' case-insensitively)
+  plus a "View all events" link.
+- Filter navigation always rendered: links
+  /timeline?action_id=<aid>&kind=proposed|approved|executed plus an 'all' link,
+  so the selected kind=<value> link is preserved on the page.
+- do_POST, /lab, /review, and all other branches untouched.
+
+STEP 4 — Acceptance (GREEN)
+----------------------------------------------------------------------
+Command: py -3 -m unittest discover -s kiro_tasks/acceptance -p "test_*.py" -v
+Result: Ran 8 tests in 4.720s — OK (8/8 PASS).
+(The process exit code 1 observed in the PowerShell wrapper is PowerShell
+treating unittest's stderr stream as an error record; unittest itself
+reported OK.)
+
+STEP 5 — Regression
+----------------------------------------------------------------------
+Command: py -3 -m unittest discover -s tests -q
+First run: 158 tests, 2 ERRORS in tests/test_release_handoff.py —
+UnicodeEncodeError (cp1252 cannot encode U+2192) inside write_text without
+encoding='utf-8'. Verified PRE-EXISTING: the identical failure reproduces on
+the untouched pristine copy (~/Downloads/pristine-corween/corween-ai), so it
+is a Windows-locale environment issue, not caused by this patch.
+Command rerun in UTF-8 mode: py -3 -X utf8 -m unittest discover -s tests -q
+Result: Ran 158 tests in 26.871s — OK (skipped=1, pre-existing KIRO_IDE_GATE
+skip). BUILD07_MCP_SUBPROCESS_GATE=PASS.
+
+STEP 6 — Offline hook verification
+----------------------------------------------------------------------
+Per .kiro/hooks/README.md the PostFileSave hook candidate is NOT activated in
+the installed IDE, so it was run manually as offline verification:
+Command (simulated event on stdin):
+  '{"event":"PostFileSave","file":"aaf/reviewer.py","tool":"kiro-ide"}' |
+  py -3 scripts/kiro_hook_runner.py   (with PYTHONUTF8=1)
+Output:
+  COAI_HOOK_LOCAL_TEST=PASS
+  COAI_HOOK_PROVENANCE=UNVERIFIED
+Receipt: .coai-local/native-proof/hook-events/hook-20261204T205056371193Z.json
+(test_exit_code 0, 158 tests OK, log sha256
+88bd1791bb51f6369673ca4d4a0d01e8741514723109f70670565b907e58178a)
+
+STEP 7 — MCP stdio probe (real subprocess response)
+----------------------------------------------------------------------
+Command: py -3 scripts/kiro_local_mcp_probe.py
+Result: LOCAL_MCP_SUBPROCESS_PASS (see evidence/kiro_mcp_response.json).
+
+STEP 8 — Spec checklist update
+----------------------------------------------------------------------
+.kiro/specs/kiro-native-integration/tasks.md: marked
+"Use Kiro Agent to implement one reviewed scoped patch and tests" complete
+(this session is that patch: aaf/reviewer.py + green acceptance contract).
+
+STEP 9 — Evidence export
+----------------------------------------------------------------------
+This file plus kiro_hook_output.txt, kiro_mcp_response.json,
+kiro_development_notes.md in evidence/.
+
+Honesty notes: the hook receipt is explicitly NOT proof of Kiro provenance
+(runner's own warning retained); the MCP probe is a real stdio subprocess,
+not a Kiro IDE invocation; the release_handoff encoding errors are
+pre-existing on pristine and unrelated to this patch.

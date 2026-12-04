@@ -1,0 +1,11 @@
+BUILD02_ISOLATED_TEST_RECEIPT
+Generated in temporary isolated working directory on 2026-10-31
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.012s
+
+OK
+BUILD02_HTTP_SMOKE=PASS
+Kiro IDE / live Hook: NOT VERIFIED
+Windows local test: NOT VERIFIED
+Production integrations: NONE

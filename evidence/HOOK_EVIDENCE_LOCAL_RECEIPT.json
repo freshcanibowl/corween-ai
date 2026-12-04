@@ -1,0 +1,9 @@
+{
+  "build": "CoAi Native Hook Evidence Gate",
+  "local_tests": "116/116 PASS",
+  "mcp_probe": "LOCAL PASS / NOT KIRO IDE",
+  "kiro_native": "PENDING",
+  "public_repo": "PENDING",
+  "timestamp_utc": "2026-11-03T20:25:36.019558+00:00",
+  "source": "local container execution"
+}

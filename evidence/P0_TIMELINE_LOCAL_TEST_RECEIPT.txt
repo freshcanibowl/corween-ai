@@ -1,0 +1,4 @@
+LOCAL PYTHON 3 UNITTEST EXECUTION (not Kiro IDE)
+python -m unittest discover -s tests -q
+Ran 100 tests in 14.127s
+OK

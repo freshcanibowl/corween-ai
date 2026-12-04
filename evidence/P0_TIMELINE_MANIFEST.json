@@ -1,0 +1,17 @@
+{
+  "scope": "LOCAL_ONLY",
+  "test_count": 100,
+  "test_status": "PASS",
+  "kiro_native": "PENDING",
+  "remote_publication": "PENDING_UNVERIFIED",
+  "demo_public": "PENDING",
+  "devpost": "NO_GO",
+  "files_sha256": {
+    "aaf/managed_record.py": "f1acac3f621a166f6de4de59f7f5b3f8ca1fc0954a248e1c5f49bd3c7ca1e812",
+    "aaf/reviewer.py": "9bba9090c9bfd4998a0a08ebc3e0f650388836f87199722b430744fbfc09973b",
+    "tests/test_timeline.py": "84a446f5f71b01e9890fd32c65ea1452deb67724e5d5d63b7faac800cfa54d6f",
+    "scripts/Timeline-Verify.ps1": "bd7a23f5b24c46b3df27d98997511fbb779dc18fbdfe396f027b68765421a057",
+    "docs/P0_AUDIT_TIMELINE_RUNBOOK.md": "53a74409053fe7661a94cd9c3bed635e6b99adc4a2f949ea44fad52b4336c561",
+    "docs/KIRO_NATIVE_EVIDENCE_GATE.md": "df645ef866c09683edf52d7e8e85d0f222df0597becfa809376259610a0ed2d9"
+  }
+}

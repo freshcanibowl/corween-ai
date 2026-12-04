@@ -1,0 +1,56 @@
+KIRO HOOK EXECUTION OUTPUT — offline verification of the PostFileSave candidate
+Captured: 2026-12-05 (UTC receipt 20261204T205056371193Z)
+Context: .kiro/hooks/run-tests.json defines a PostFileSave hook
+(command: python scripts/kiro_hook_runner.py) but per .kiro/hooks/README.md
+it is NOT YET ACTIVATED in the installed Kiro IDE. Offline verification was
+therefore performed by invoking the exact hook command manually with a
+simulated event on stdin, after the timeline patch was in place.
+
+INVOCATION
+----------
+stdin:  {"event":"PostFileSave","file":"aaf/reviewer.py","tool":"kiro-ide"}
+command: py -3 scripts/kiro_hook_runner.py   (env PYTHONUTF8=1 for Windows locale)
+
+TERMINAL OUTPUT
+---------------
+COAI_HOOK_LOCAL_TEST=PASS
+COAI_HOOK_PROVENANCE=UNVERIFIED
+exit code: 0
+
+WHAT THE HOOK RAN
+-----------------
+test_command: python -m unittest discover -s tests -q
+test_exit_code: 0
+
+Test log tail (full log kept at
+.coai-local/native-proof/hook-events/hook-20261204T205056371193Z.test-output.txt):
+  ----------------------------------------------------------------------
+  Ran 158 tests in 25.427s
+  OK (skipped=1)
+
+RECEIPT (verbatim)
+------------------
+{
+  "schema": "coai-hook-local-v1",
+  "captured_at_utc": "20261204T205056371193Z",
+  "source_claim": "command_invoked; caller_not_authenticated",
+  "event_metadata": {
+    "event_keys": [
+      "event",
+      "file",
+      "tool"
+    ],
+    "event_json_received": true
+  },
+  "test_command": "python -m unittest discover -s tests -q",
+  "test_exit_code": 0,
+  "test_log_sha256": "88bd1791bb51f6369673ca4d4a0d01e8741514723109f70670565b907e58178a",
+  "test_log_file": "hook-20261204T205056371193Z.test-output.txt",
+  "warning": "This receipt cannot prove Kiro caused the invocation; review IDE session and actual hook panel."
+}
+
+PROVENANCE DISCLAIMER (from the hook runner itself, retained verbatim above):
+this receipt cannot prove Kiro caused the invocation. The installed Kiro IDE
+did not fire the hook because the hook candidate is disabled; no claim is
+made that the IDE hook panel executed. Activating the hook in the IDE and
+capturing real panel output remains the open checklist item.

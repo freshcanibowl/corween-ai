@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.coverage
+*.sqlite3
+build/
+dist/
+# Do NOT ignore .kiro — mandatory for the event.
+.coai-local/
+
+# Never publish real native proof before sanitization
+evidence/native-private/

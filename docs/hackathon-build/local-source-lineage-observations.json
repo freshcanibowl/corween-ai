@@ -1,0 +1,728 @@
+{
+  "schema": "corween-source-lineage-observation-v1",
+  "evidence_class": "LOCAL_HASH_COMPARISON_ONLY",
+  "official_new_project_eligibility_verified": false,
+  "source_origin_verified": false,
+  "disclaimer": "ZIP entry timestamps and snapshot hash matches are not reliable proof of first creation, Kiro use, ownership or official eligibility.",
+  "items": [
+    {
+      "component": "managed-record-engine",
+      "path": "aaf/managed_record.py",
+      "current_sha256": "f1acac3f621a166f6de4de59f7f5b3f8ca1fc0954a248e1c5f49bd3c7ca1e812",
+      "comparisons": [
+        {
+          "archive": "CoAi_Kiro_Hook_Evidence_116Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/managed_record.py",
+          "sha256": "f1acac3f621a166f6de4de59f7f5b3f8ca1fc0954a248e1c5f49bd3c7ca1e812",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T18:11:20"
+        },
+        {
+          "archive": "CoAi_Kiro_Native_Evidence_Gate_107Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/managed_record.py",
+          "sha256": "f1acac3f621a166f6de4de59f7f5b3f8ca1fc0954a248e1c5f49bd3c7ca1e812",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T18:11:20"
+        },
+        {
+          "archive": "CoAi_Kiro_Native_Handoff_120Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/managed_record.py",
+          "sha256": "f1acac3f621a166f6de4de59f7f5b3f8ca1fc0954a248e1c5f49bd3c7ca1e812",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T20:27:08"
+        },
+        {
+          "archive": "CoAi_Kiro_Native_Preflight_110Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/managed_record.py",
+          "sha256": "f1acac3f621a166f6de4de59f7f5b3f8ca1fc0954a248e1c5f49bd3c7ca1e812",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T18:11:20"
+        },
+        {
+          "archive": "CoAi_Kiroween_2026_Official_Alignment_Build01.zip",
+          "entry": "coai-kiroween-2026/aaf/managed_record.py",
+          "sha256": "f1acac3f621a166f6de4de59f7f5b3f8ca1fc0954a248e1c5f49bd3c7ca1e812",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CoAi_Kiroween_Judge_Ready_P0_81Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/managed_record.py",
+          "sha256": "ae354fb40047bc81efe3a589e919c6b3cc2052fea99cd056026c919462a6d36d",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-03T17:55:54"
+        },
+        {
+          "archive": "CoAi_P0_Audit_Timeline_100Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/managed_record.py",
+          "sha256": "f1acac3f621a166f6de4de59f7f5b3f8ca1fc0954a248e1c5f49bd3c7ca1e812",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T18:11:20"
+        },
+        {
+          "archive": "CoAi_P0_Reviewer_UI_92Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/managed_record.py",
+          "sha256": "25613036242a301e4a7fbfc6b6d92bb33e2ded2e52606478c83a5d69cce9e24c",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-03T18:01:12"
+        },
+        {
+          "archive": "CorWeen_AI_Build02_Interactive_JudgeLab_128Tests.zip",
+          "entry": "corween-ai/aaf/managed_record.py",
+          "sha256": "f1acac3f621a166f6de4de59f7f5b3f8ca1fc0954a248e1c5f49bd3c7ca1e812",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Build03_Kiro_RedGreen_Handoff.zip",
+          "entry": "corween-ai/aaf/managed_record.py",
+          "sha256": "f1acac3f621a166f6de4de59f7f5b3f8ca1fc0954a248e1c5f49bd3c7ca1e812",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Build04_Native_RedGreen_Gate_138Tests.zip",
+          "entry": "corween-ai/aaf/managed_record.py",
+          "sha256": "f1acac3f621a166f6de4de59f7f5b3f8ca1fc0954a248e1c5f49bd3c7ca1e812",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Build05_Official_Eligibility_Preflight_146Tests.zip",
+          "entry": "corween-ai/aaf/managed_record.py",
+          "sha256": "f1acac3f621a166f6de4de59f7f5b3f8ca1fc0954a248e1c5f49bd3c7ca1e812",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Kiroween_2026_Build01.zip",
+          "entry": "corween-ai/aaf/managed_record.py",
+          "sha256": "f1acac3f621a166f6de4de59f7f5b3f8ca1fc0954a248e1c5f49bd3c7ca1e812",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        }
+      ],
+      "matches_predecessor_zip": true
+    },
+    {
+      "component": "mcp-server",
+      "path": "aaf/mcp_server.py",
+      "current_sha256": "ca0f153a35f068d154d06c04fc982eda4414786fe44c659a550fc7b407106736",
+      "comparisons": [
+        {
+          "archive": "CoAi_Build12_Publish_Fix.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "4408c639a30ea12c1928e302f290f6cbce83c0357959525d8387c402a5d94cf9",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-02T02:43:22"
+        },
+        {
+          "archive": "CoAi_Kiro_Hook_Evidence_116Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "ca0f153a35f068d154d06c04fc982eda4414786fe44c659a550fc7b407106736",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T17:54:06"
+        },
+        {
+          "archive": "CoAi_Kiro_Native_Evidence_Gate_107Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "ca0f153a35f068d154d06c04fc982eda4414786fe44c659a550fc7b407106736",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T17:54:06"
+        },
+        {
+          "archive": "CoAi_Kiro_Native_Handoff_120Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "ca0f153a35f068d154d06c04fc982eda4414786fe44c659a550fc7b407106736",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T20:27:08"
+        },
+        {
+          "archive": "CoAi_Kiro_Native_Preflight_110Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "ca0f153a35f068d154d06c04fc982eda4414786fe44c659a550fc7b407106736",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T17:54:06"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build05_Synthetic_MCP.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "4408c639a30ea12c1928e302f290f6cbce83c0357959525d8387c402a5d94cf9",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build06_Release_Gate.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "4408c639a30ea12c1928e302f290f6cbce83c0357959525d8387c402a5d94cf9",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build07_Kiro_Protocol_Gate.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "4408c639a30ea12c1928e302f290f6cbce83c0357959525d8387c402a5d94cf9",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build08_Public_Demo_Gate.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "4408c639a30ea12c1928e302f290f6cbce83c0357959525d8387c402a5d94cf9",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build09_Release_Candidate.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "4408c639a30ea12c1928e302f290f6cbce83c0357959525d8387c402a5d94cf9",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build10_Public_Launch_Gate.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "4408c639a30ea12c1928e302f290f6cbce83c0357959525d8387c402a5d94cf9",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build11_Ship_Gate.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "4408c639a30ea12c1928e302f290f6cbce83c0357959525d8387c402a5d94cf9",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build12_Public_Release_Handoff.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "4408c639a30ea12c1928e302f290f6cbce83c0357959525d8387c402a5d94cf9",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween_2026_Official_Alignment_Build01.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "ca0f153a35f068d154d06c04fc982eda4414786fe44c659a550fc7b407106736",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CoAi_Kiroween_Judge_Ready_P0_81Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "ca0f153a35f068d154d06c04fc982eda4414786fe44c659a550fc7b407106736",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T17:54:06"
+        },
+        {
+          "archive": "CoAi_P0_Audit_Timeline_100Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "ca0f153a35f068d154d06c04fc982eda4414786fe44c659a550fc7b407106736",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T17:54:06"
+        },
+        {
+          "archive": "CoAi_P0_Reviewer_UI_92Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "ca0f153a35f068d154d06c04fc982eda4414786fe44c659a550fc7b407106736",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T17:54:06"
+        },
+        {
+          "archive": "CoAi_P0_Trusted_Execution_Remediation.zip",
+          "entry": "coai-kiroween-2026/aaf/mcp_server.py",
+          "sha256": "99a6611cb07dbfb1a2be15f6c80ad75bed1261c8cbb80945a06f747b2f29fe52",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-03T17:27:10"
+        },
+        {
+          "archive": "CorWeen_AI_Build02_Interactive_JudgeLab_128Tests.zip",
+          "entry": "corween-ai/aaf/mcp_server.py",
+          "sha256": "ca0f153a35f068d154d06c04fc982eda4414786fe44c659a550fc7b407106736",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Build03_Kiro_RedGreen_Handoff.zip",
+          "entry": "corween-ai/aaf/mcp_server.py",
+          "sha256": "ca0f153a35f068d154d06c04fc982eda4414786fe44c659a550fc7b407106736",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Build04_Native_RedGreen_Gate_138Tests.zip",
+          "entry": "corween-ai/aaf/mcp_server.py",
+          "sha256": "ca0f153a35f068d154d06c04fc982eda4414786fe44c659a550fc7b407106736",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Build05_Official_Eligibility_Preflight_146Tests.zip",
+          "entry": "corween-ai/aaf/mcp_server.py",
+          "sha256": "ca0f153a35f068d154d06c04fc982eda4414786fe44c659a550fc7b407106736",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Kiroween_2026_Build01.zip",
+          "entry": "corween-ai/aaf/mcp_server.py",
+          "sha256": "ca0f153a35f068d154d06c04fc982eda4414786fe44c659a550fc7b407106736",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        }
+      ],
+      "matches_predecessor_zip": true
+    },
+    {
+      "component": "reviewer-ui",
+      "path": "aaf/reviewer.py",
+      "current_sha256": "21c950a3fb5816288a991359802eceba59553f239f449a48c6dd6d0ae03d9a1a",
+      "comparisons": [
+        {
+          "archive": "CoAi_Kiro_Hook_Evidence_116Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/reviewer.py",
+          "sha256": "9bba9090c9bfd4998a0a08ebc3e0f650388836f87199722b430744fbfc09973b",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-03T18:11:20"
+        },
+        {
+          "archive": "CoAi_Kiro_Native_Evidence_Gate_107Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/reviewer.py",
+          "sha256": "9bba9090c9bfd4998a0a08ebc3e0f650388836f87199722b430744fbfc09973b",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-03T18:11:20"
+        },
+        {
+          "archive": "CoAi_Kiro_Native_Handoff_120Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/reviewer.py",
+          "sha256": "9bba9090c9bfd4998a0a08ebc3e0f650388836f87199722b430744fbfc09973b",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-03T20:27:08"
+        },
+        {
+          "archive": "CoAi_Kiro_Native_Preflight_110Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/reviewer.py",
+          "sha256": "9bba9090c9bfd4998a0a08ebc3e0f650388836f87199722b430744fbfc09973b",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-03T18:11:20"
+        },
+        {
+          "archive": "CoAi_Kiroween_2026_Official_Alignment_Build01.zip",
+          "entry": "coai-kiroween-2026/aaf/reviewer.py",
+          "sha256": "9bba9090c9bfd4998a0a08ebc3e0f650388836f87199722b430744fbfc09973b",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CoAi_P0_Audit_Timeline_100Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/reviewer.py",
+          "sha256": "9bba9090c9bfd4998a0a08ebc3e0f650388836f87199722b430744fbfc09973b",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-03T18:11:20"
+        },
+        {
+          "archive": "CoAi_P0_Reviewer_UI_92Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/reviewer.py",
+          "sha256": "8f5fc1ae5ee6752850d7cf364f65e8bbd100bb0b8ce5f5d04be105febb76ee2a",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-03T18:01:12"
+        },
+        {
+          "archive": "CorWeen_AI_Build02_Interactive_JudgeLab_128Tests.zip",
+          "entry": "corween-ai/aaf/reviewer.py",
+          "sha256": "21c950a3fb5816288a991359802eceba59553f239f449a48c6dd6d0ae03d9a1a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:46:34"
+        },
+        {
+          "archive": "CorWeen_AI_Build03_Kiro_RedGreen_Handoff.zip",
+          "entry": "corween-ai/aaf/reviewer.py",
+          "sha256": "21c950a3fb5816288a991359802eceba59553f239f449a48c6dd6d0ae03d9a1a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:46:32"
+        },
+        {
+          "archive": "CorWeen_AI_Build04_Native_RedGreen_Gate_138Tests.zip",
+          "entry": "corween-ai/aaf/reviewer.py",
+          "sha256": "21c950a3fb5816288a991359802eceba59553f239f449a48c6dd6d0ae03d9a1a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:46:32"
+        },
+        {
+          "archive": "CorWeen_AI_Build05_Official_Eligibility_Preflight_146Tests.zip",
+          "entry": "corween-ai/aaf/reviewer.py",
+          "sha256": "21c950a3fb5816288a991359802eceba59553f239f449a48c6dd6d0ae03d9a1a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:46:32"
+        },
+        {
+          "archive": "CorWeen_AI_Kiroween_2026_Build01.zip",
+          "entry": "corween-ai/aaf/reviewer.py",
+          "sha256": "9bba9090c9bfd4998a0a08ebc3e0f650388836f87199722b430744fbfc09973b",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        }
+      ],
+      "matches_predecessor_zip": false
+    },
+    {
+      "component": "http-server",
+      "path": "aaf/server.py",
+      "current_sha256": "49a44f935a0672ae69839082d3087f744af914cd90cf2c3707925c776b637b8a",
+      "comparisons": [
+        {
+          "archive": "CoAi_Build12_Publish_Fix.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "972f65282588807db90ff8ae58d80be4df4d5224cca56333872c164686b9471a",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-02T02:43:22"
+        },
+        {
+          "archive": "CoAi_Kiro_Hook_Evidence_116Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "49a44f935a0672ae69839082d3087f744af914cd90cf2c3707925c776b637b8a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T17:54:06"
+        },
+        {
+          "archive": "CoAi_Kiro_Native_Evidence_Gate_107Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "49a44f935a0672ae69839082d3087f744af914cd90cf2c3707925c776b637b8a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T17:54:06"
+        },
+        {
+          "archive": "CoAi_Kiro_Native_Handoff_120Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "49a44f935a0672ae69839082d3087f744af914cd90cf2c3707925c776b637b8a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T20:27:08"
+        },
+        {
+          "archive": "CoAi_Kiro_Native_Preflight_110Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "49a44f935a0672ae69839082d3087f744af914cd90cf2c3707925c776b637b8a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T17:54:06"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build02_Brand_Update.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "9568f1ae0e659dca6a37b112e4cb1edb675df9a811feba1c86e9a9f62c7052c4",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-10-31T13:17:40"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build03_Kiro_Readiness.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "9568f1ae0e659dca6a37b112e4cb1edb675df9a811feba1c86e9a9f62c7052c4",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-10-31T13:17:40"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build04_Agent_Studio.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "972f65282588807db90ff8ae58d80be4df4d5224cca56333872c164686b9471a",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T14:53:52"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build05_Synthetic_MCP.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "972f65282588807db90ff8ae58d80be4df4d5224cca56333872c164686b9471a",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T14:53:50"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build06_Release_Gate.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "972f65282588807db90ff8ae58d80be4df4d5224cca56333872c164686b9471a",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T14:53:50"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build07_Kiro_Protocol_Gate.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "972f65282588807db90ff8ae58d80be4df4d5224cca56333872c164686b9471a",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T14:53:50"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build08_Public_Demo_Gate.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "972f65282588807db90ff8ae58d80be4df4d5224cca56333872c164686b9471a",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T14:53:50"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build09_Release_Candidate.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "972f65282588807db90ff8ae58d80be4df4d5224cca56333872c164686b9471a",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T14:53:50"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build10_Public_Launch_Gate.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "972f65282588807db90ff8ae58d80be4df4d5224cca56333872c164686b9471a",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T14:53:50"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build11_Ship_Gate.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "972f65282588807db90ff8ae58d80be4df4d5224cca56333872c164686b9471a",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T14:53:50"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build12_Public_Release_Handoff.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "972f65282588807db90ff8ae58d80be4df4d5224cca56333872c164686b9471a",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-01T14:53:50"
+        },
+        {
+          "archive": "CoAi_Kiroween_2026_Official_Alignment_Build01.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "49a44f935a0672ae69839082d3087f744af914cd90cf2c3707925c776b637b8a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CoAi_Kiroween_Judge_Ready_P0_81Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "49a44f935a0672ae69839082d3087f744af914cd90cf2c3707925c776b637b8a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T17:54:06"
+        },
+        {
+          "archive": "CoAi_P0_Audit_Timeline_100Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "49a44f935a0672ae69839082d3087f744af914cd90cf2c3707925c776b637b8a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T17:54:06"
+        },
+        {
+          "archive": "CoAi_P0_Reviewer_UI_92Tests.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "49a44f935a0672ae69839082d3087f744af914cd90cf2c3707925c776b637b8a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T17:54:06"
+        },
+        {
+          "archive": "CoAi_P0_Trusted_Execution_Remediation.zip",
+          "entry": "coai-kiroween-2026/aaf/server.py",
+          "sha256": "5d579e0caf05127e474aece54bf28465180835c39ce39d1684b0abbaf7084099",
+          "identical_bytes": false,
+          "zip_entry_timestamp_untrusted": "2026-11-03T17:27:10"
+        },
+        {
+          "archive": "CorWeen_AI_Build02_Interactive_JudgeLab_128Tests.zip",
+          "entry": "corween-ai/aaf/server.py",
+          "sha256": "49a44f935a0672ae69839082d3087f744af914cd90cf2c3707925c776b637b8a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Build03_Kiro_RedGreen_Handoff.zip",
+          "entry": "corween-ai/aaf/server.py",
+          "sha256": "49a44f935a0672ae69839082d3087f744af914cd90cf2c3707925c776b637b8a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Build04_Native_RedGreen_Gate_138Tests.zip",
+          "entry": "corween-ai/aaf/server.py",
+          "sha256": "49a44f935a0672ae69839082d3087f744af914cd90cf2c3707925c776b637b8a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Build05_Official_Eligibility_Preflight_146Tests.zip",
+          "entry": "corween-ai/aaf/server.py",
+          "sha256": "49a44f935a0672ae69839082d3087f744af914cd90cf2c3707925c776b637b8a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Kiroween_2026_Build01.zip",
+          "entry": "corween-ai/aaf/server.py",
+          "sha256": "49a44f935a0672ae69839082d3087f744af914cd90cf2c3707925c776b637b8a",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        }
+      ],
+      "matches_predecessor_zip": true
+    },
+    {
+      "component": "kiro-artifacts",
+      "path": ".kiro/settings/mcp.json",
+      "current_sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+      "comparisons": [
+        {
+          "archive": "CoAi_Build12_Publish_Fix.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-02T02:43:22"
+        },
+        {
+          "archive": "CoAi_Kiro_Hook_Evidence_116Tests.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T16:54:38"
+        },
+        {
+          "archive": "CoAi_Kiro_Native_Evidence_Gate_107Tests.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T16:54:38"
+        },
+        {
+          "archive": "CoAi_Kiro_Native_Handoff_120Tests.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T20:27:08"
+        },
+        {
+          "archive": "CoAi_Kiro_Native_Preflight_110Tests.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T16:54:38"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build05_Synthetic_MCP.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build06_Release_Gate.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build07_Kiro_Protocol_Gate.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build08_Public_Demo_Gate.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build09_Release_Candidate.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build10_Public_Launch_Gate.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build11_Ship_Gate.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween2026_Build12_Public_Release_Handoff.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-01T15:04:46"
+        },
+        {
+          "archive": "CoAi_Kiroween_2026_Official_Alignment_Build01.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CoAi_Kiroween_Judge_Ready_P0_81Tests.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T16:54:38"
+        },
+        {
+          "archive": "CoAi_P0_Audit_Timeline_100Tests.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T16:54:38"
+        },
+        {
+          "archive": "CoAi_P0_Reviewer_UI_92Tests.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T16:54:38"
+        },
+        {
+          "archive": "CoAi_P0_Trusted_Execution_Remediation.zip",
+          "entry": "coai-kiroween-2026/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-03T16:54:38"
+        },
+        {
+          "archive": "CorWeen_AI_Build02_Interactive_JudgeLab_128Tests.zip",
+          "entry": "corween-ai/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Build03_Kiro_RedGreen_Handoff.zip",
+          "entry": "corween-ai/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Build04_Native_RedGreen_Gate_138Tests.zip",
+          "entry": "corween-ai/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Build05_Official_Eligibility_Preflight_146Tests.zip",
+          "entry": "corween-ai/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        },
+        {
+          "archive": "CorWeen_AI_Kiroween_2026_Build01.zip",
+          "entry": "corween-ai/.kiro/settings/mcp.json",
+          "sha256": "b0f26014d52cb1c87bdff1d10b07de5e53c402accacb8b9baa69da1378cec441",
+          "identical_bytes": true,
+          "zip_entry_timestamp_untrusted": "2026-11-12T21:21:00"
+        }
+      ],
+      "matches_predecessor_zip": true
+    }
+  ]
+}

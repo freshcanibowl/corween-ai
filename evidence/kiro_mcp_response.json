@@ -1,0 +1,49 @@
+{
+  "evidence_of": "coai-synthetic-readonly MCP server stdio probe (real subprocess, not a Kiro IDE invocation)",
+  "captured_utc": "2026-12-05",
+  "workspace_config": ".kiro/settings/mcp.json",
+  "mcp_servers": {
+    "coai-synthetic-readonly": {
+      "command": "python -m aaf.mcp_server",
+      "disabled": false,
+      "autoApprove": []
+    }
+  },
+  "probe_script": "scripts/kiro_local_mcp_probe.py",
+  "probe_command": "py -3 scripts/kiro_local_mcp_probe.py",
+  "probe_exit_code": 0,
+  "probe_result": {
+    "gate": "LOCAL_MCP_SUBPROCESS_PASS",
+    "not_kiro_ide": true,
+    "protocol": "2025-06-18",
+    "required_tools_found": [
+      "coai_execute_record_change",
+      "coai_propose_record_change",
+      "coai_verify_record_audit"
+    ],
+    "response_ids": [
+      1,
+      2,
+      3
+    ],
+    "database_isolated": true,
+    "mcp_stdout_json_only": true
+  },
+  "probe_detail": {
+    "jsonrpc_frames_sent": [
+      {"id": 1, "method": "initialize", "protocolVersion": "2025-06-18"},
+      {"method": "notifications/initialized"},
+      {"id": 2, "method": "tools/list"},
+      {"id": 3, "method": "tools/call", "tool": "coai_verify_record_audit"}
+    ],
+    "checks_passed": [
+      "subprocess exit code 0",
+      "stdout is JSON-RPC lines only",
+      "response id sequence [1, 2, 3]",
+      "initialize result protocolVersion 2025-06-18",
+      "tools/list contains all required tools",
+      "coai_verify_record_audit returned content, isError false"
+    ]
+  },
+  "honesty_note": "This is a real stdio MCP server subprocess response. It is NOT evidence that the Kiro IDE connected to or called the MCP server; no Kiro IDE MCP session was recorded. The KIRO_IDE_GATE remains PENDING per the regression suite."
+}

@@ -1,0 +1,23 @@
+{
+  "project": "CorWeen AI Build 03",
+  "scope": "Red-first native Kiro handoff, not Kiro runtime evidence",
+  "baseline_tests": {
+    "pass": 128,
+    "total": 128
+  },
+  "feature_acceptance": {
+    "pass": 2,
+    "fail": 6,
+    "total": 8,
+    "expected_stage": "RED_BEFORE_KIRO"
+  },
+  "kiro_native_gate": "PENDING",
+  "remote_full_source_gate": "NOT_VERIFIED",
+  "files_sha256": {
+    "kiro_tasks/acceptance/test_timeline_filter_acceptance.py": "f51f6946b5afeea865b1f310579b7493eaea27b5caaf02374335117121698257",
+    "docs/CORWEEN_KIRO_PROMPT.md": "6cf50d1e707340e970272d92f1b219b812b093678df39977cf2e8e7179063dab",
+    "docs/BUILD03_OFFICIAL_GATES.md": "904e6026d1926cee8b802e11ffbbfe70ee3e7784dc36c53c0eb7bc45a0b1b7b8",
+    "docs/BUILD03_TEST_FIRST_RECEIPT.md": "f88fd491f95e1d920b08aa12197c13ccbe7bf7bf91493570e5be4104ee56a1f4",
+    ".kiro/specs/corween-ai-native-sprint/tasks.md": "08a4bb4ca60deac7fe0459fdea916d0d49d7b7f38a5f995d77af36b3e3fde747"
+  }
+}

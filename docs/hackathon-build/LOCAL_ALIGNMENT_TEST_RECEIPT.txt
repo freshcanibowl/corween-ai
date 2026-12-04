@@ -1,0 +1,22 @@
+Command: python -m unittest discover -s tests -q
+Exit code: 0
+Environment: container; NOT Kiro IDE, NOT end-user Windows.
+127.0.0.1 - - [12/Nov/2026 21:21:01] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:21:01] "GET /static/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:21:01] "GET /static/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:21:01] "POST /requests HTTP/1.1" 201 -
+127.0.0.1 - - [12/Nov/2026 21:21:01] "POST /requests/43e7d123-0106-4d55-b048-230ebf20b361/approve HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:21:01] "POST /requests HTTP/1.1" 201 -
+127.0.0.1 - - [12/Nov/2026 21:21:01] "POST /requests/1e66712f-e98a-48b9-941a-26e0bdbbc6cd/reject HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:21:01] "GET /audit HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:21:01] "GET /audit/verify HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:21:01] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:21:01] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:21:05] "POST /managed/actions/efd46739-fce7-43e4-bbcf-be9a0ebe16d2/approve HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:21:05] "GET /managed/record HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:21:06] "POST /trusted/actions/d17b392a-4aa7-49b4-841a-7a826580a925/approve HTTP/1.1" 400 -
+127.0.0.1 - - [12/Nov/2026 21:21:06] "POST /trusted/actions/d17b392a-4aa7-49b4-841a-7a826580a925/approve HTTP/1.1" 200 -
+----------------------------------------------------------------------
+Ran 120 tests in 15.715s
+
+OK

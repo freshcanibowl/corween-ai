@@ -1,0 +1,25 @@
+{
+  "schema": "corween-build05-local-evidence-v1",
+  "created_utc": "2026-11-13T15:21:45.377110+00:00",
+  "local_regression": {
+    "tests_run": 146,
+    "result": "PASS"
+  },
+  "kiro_filter_acceptance": {
+    "tests_run": 8,
+    "passed": 2,
+    "failed": 6,
+    "result": "EXPECTED_RED"
+  },
+  "origins": "PENDING",
+  "kiro_native": "PENDING",
+  "public_source": "NOT_VERIFIED",
+  "file_sha256": {
+    "scripts/corween_eligibility_audit.py": "0f310e2c98b14277d17cafca0a81cb1ac4b5e6aa8796507e62aec7cbe423cb85",
+    "tests/test_corween_eligibility_audit.py": "ff747cb7a82af95a704924da2ec25a4be58c497158a074b817de83d821d3dd9c",
+    "docs/CORWEEN_BUILD05_ELIGIBILITY_RELEASE.md": "af42f618e4d842ce95aa2cd9e58c5191784302fce16ab7b4ed81b36a8f8898cc",
+    "scripts/CorWeen-Build05-Preflight.ps1": "57b62b8cdf84d51ac032cf68c6ad82cb40e981782190afb4aac645b61d471692",
+    "README.md": "e6a8b26a3d4469b61a7dd9ee5d8b49cf92da7106f1a38cc1c51fdccdbb890242"
+  },
+  "claim_boundary": "These are local results, not native Kiro or official eligibility evidence."
+}

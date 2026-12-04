@@ -1,0 +1,26 @@
+{
+  "build": "CorWeen AI Build 02",
+  "scope": "localhost synthetic Judge Lab",
+  "local_test_count": 128,
+  "kiro_native": "PENDING",
+  "public_deployment": "PENDING",
+  "origin_provenance": "PENDING",
+  "files": [
+    {
+      "path": "aaf/reviewer.py",
+      "sha256": "21c950a3fb5816288a991359802eceba59553f239f449a48c6dd6d0ae03d9a1a"
+    },
+    {
+      "path": "tests/test_judge_lab.py",
+      "sha256": "8e0ca6b34269389e1f1aa26b97eb602bf3fe63445c8ebe0852e603cc468e79fc"
+    },
+    {
+      "path": "docs/CORWEEN_BUILD02_JUDGE_LAB.md",
+      "sha256": "9804ab462f92c57207d025cdd12e9a7dd2e6d1d228b954ec341f155207ee0336"
+    },
+    {
+      "path": "scripts/Start-CorWeen-JudgeLab.ps1",
+      "sha256": "91912c0818d14951287e305d283e4200194fac04cc218cb705ce49475d88d275"
+    }
+  ]
+}

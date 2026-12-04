@@ -1,0 +1,21 @@
+127.0.0.1 - - [12/Nov/2026 21:48:23] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:48:23] "GET /static/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:48:23] "GET /static/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:48:23] "POST /requests HTTP/1.1" 201 -
+127.0.0.1 - - [12/Nov/2026 21:48:23] "POST /requests/0ca02cf8-f14d-4bac-9532-4ed8cfd18714/approve HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:48:23] "POST /requests HTTP/1.1" 201 -
+127.0.0.1 - - [12/Nov/2026 21:48:23] "POST /requests/6f4bbdb5-232e-48bc-80a8-654a669dd038/reject HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:48:23] "GET /audit HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:48:23] "GET /audit/verify HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:48:23] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:48:23] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:48:32] "POST /managed/actions/55b4e5ac-d77a-4c8a-a401-2562926fae16/approve HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:48:32] "GET /managed/record HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2026 21:48:34] "POST /trusted/actions/e62317d0-54ba-48fa-9727-8794e64428f1/approve HTTP/1.1" 400 -
+127.0.0.1 - - [12/Nov/2026 21:48:34] "POST /trusted/actions/e62317d0-54ba-48fa-9727-8794e64428f1/approve HTTP/1.1" 200 -
+----------------------------------------------------------------------
+Ran 128 tests in 20.873s
+
+OK
+BUILD07_MCP_SUBPROCESS_GATE=PASS
+KIRO_IDE_GATE=PENDING

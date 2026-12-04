@@ -1,0 +1,37 @@
+{
+  "title": "CoAi Judge Evidence Manifest — local only",
+  "date": "2026-11-04",
+  "project": "coai-kiroween-2026",
+  "actual_tests": {
+    "count": 81,
+    "result": "PASS",
+    "receipt": "evidence/JUDGE_81_TESTS_LOCAL_OUTPUT.txt"
+  },
+  "high_risk_scenario": {
+    "case": "synthetic managed-record update",
+    "receipt": "evidence/JUDGE_BEFORE_AFTER_LOCAL.json",
+    "type": "local scripted demonstration; not Kiro IDE"
+  },
+  "gates": {
+    "local_technical_slice": "PASS",
+    "real_kiro_ide": "PENDING",
+    "real_kiro_hook": "PENDING",
+    "real_kiro_mcp": "PENDING",
+    "public_github_source": "PENDING",
+    "public_demo": "PENDING",
+    "video": "PENDING",
+    "devpost_submission": "NO_GO",
+    "production_human_identity": "NO_GO"
+  },
+  "limitations": [
+    "No real human identity or SSO",
+    "No real external effects",
+    "No public app integration verified",
+    "Hash chain not administrator-immutable",
+    "Kiro runtime not verified"
+  ],
+  "sha256": {
+    "evidence/JUDGE_81_TESTS_LOCAL_OUTPUT.txt": "96c44e5391297d6c394b9a44d072e7c7550937d10bd167aa2ba35df325993c93",
+    "evidence/JUDGE_BEFORE_AFTER_LOCAL.json": "11046e39cba9fee4bd21f397d96ccaa4a25b497422962fa4de706f1b16b83c39"
+  }
+}

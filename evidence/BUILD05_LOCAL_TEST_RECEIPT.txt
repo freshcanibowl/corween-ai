@@ -1,0 +1,56 @@
+Local container verification; not a Kiro session; not Windows. UTC 2026-11-01T15:04:51.431348+00:00
+test_concurrent_approve_single_effect (test_build02.Build02Tests.test_concurrent_approve_single_effect) ... ok
+test_create_retry_is_idempotent (test_build02.Build02Tests.test_create_retry_is_idempotent) ... ok
+test_failure_is_fail_closed (test_build02.Build02Tests.test_failure_is_fail_closed) ... ok
+test_invalid_keys (test_build02.Build02Tests.test_invalid_keys) ... ok
+test_key_conflict_rejected (test_build02.Build02Tests.test_key_conflict_rejected) ... ok
+test_property_transitions_generated (test_build02.Build02Tests.test_property_transitions_generated) ... ok
+test_receipt_is_synthetic (test_build02.Build02Tests.test_receipt_is_synthetic) ... ok
+test_rejected_never_calls_tool (test_build02.Build02Tests.test_rejected_never_calls_tool) ... ok
+test_same_key_different_owner_allowed (test_build02.Build02Tests.test_same_key_different_owner_allowed) ... ok
+test_snapshot_not_mutable (test_build02.Build02Tests.test_snapshot_not_mutable) ... ok
+test_tamper_head_detected (test_build02.Build02Tests.test_tamper_head_detected) ... ok
+test_wrong_actor_leaves_state_unchanged (test_build02.Build02Tests.test_wrong_actor_leaves_state_unchanged) ... ok
+test_01_home_renders (test_build04.Build04HTTPTests.test_01_home_renders) ... 127.0.0.1 - - [01/Nov/2026 15:04:49] "GET / HTTP/1.1" 200 -
+ok
+test_02_static_assets (test_build04.Build04HTTPTests.test_02_static_assets) ... 127.0.0.1 - - [01/Nov/2026 15:04:49] "GET /static/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Nov/2026 15:04:49] "GET /static/style.css HTTP/1.1" 200 -
+ok
+test_03_full_approval_flow (test_build04.Build04HTTPTests.test_03_full_approval_flow) ... 127.0.0.1 - - [01/Nov/2026 15:04:49] "POST /requests HTTP/1.1" 201 -
+127.0.0.1 - - [01/Nov/2026 15:04:49] "POST /requests/7fe07fd3-1616-4904-9e4b-57155fdb92a1/approve HTTP/1.1" 200 -
+ok
+test_04_reject_flow (test_build04.Build04HTTPTests.test_04_reject_flow) ... 127.0.0.1 - - [01/Nov/2026 15:04:49] "POST /requests HTTP/1.1" 201 -
+127.0.0.1 - - [01/Nov/2026 15:04:49] "POST /requests/518d3535-3fa1-42b2-a25a-9244dc8ee3fd/reject HTTP/1.1" 200 -
+ok
+test_05_audit_endpoint (test_build04.Build04HTTPTests.test_05_audit_endpoint) ... 127.0.0.1 - - [01/Nov/2026 15:04:49] "GET /audit HTTP/1.1" 200 -
+127.0.0.1 - - [01/Nov/2026 15:04:49] "GET /audit/verify HTTP/1.1" 200 -
+ok
+test_06_health_label (test_build04.Build04HTTPTests.test_06_health_label) ... 127.0.0.1 - - [01/Nov/2026 15:04:49] "GET /health HTTP/1.1" 200 -
+ok
+test_07_ui_no_external_links (test_build04.Build04HTTPTests.test_07_ui_no_external_links) ... 127.0.0.1 - - [01/Nov/2026 15:04:49] "GET / HTTP/1.1" 200 -
+ok
+test_audit (test_build05_mcp.TestMCP.test_audit) ... ok
+test_initialize (test_build05_mcp.TestMCP.test_initialize) ... ok
+test_invalid_preview (test_build05_mcp.TestMCP.test_invalid_preview) ... ok
+test_notification (test_build05_mcp.TestMCP.test_notification) ... ok
+test_ping (test_build05_mcp.TestMCP.test_ping) ... ok
+test_preview (test_build05_mcp.TestMCP.test_preview) ... ok
+test_stdio_subprocess (test_build05_mcp.TestMCP.test_stdio_subprocess) ... ok
+test_tools (test_build05_mcp.TestMCP.test_tools) ... ok
+test_unknown_method (test_build05_mcp.TestMCP.test_unknown_method) ... ok
+test_unknown_tool (test_build05_mcp.TestMCP.test_unknown_tool) ... ok
+test_authorized_approval (test_engine.DemoTests.test_authorized_approval) ... ok
+test_duplicate_approval_blocked (test_engine.DemoTests.test_duplicate_approval_blocked) ... ok
+test_empty_rejected (test_engine.DemoTests.test_empty_rejected) ... ok
+test_event_hash_chain (test_engine.DemoTests.test_event_hash_chain) ... ok
+test_initial_state (test_engine.DemoTests.test_initial_state) ... ok
+test_no_external_effect (test_engine.DemoTests.test_no_external_effect) ... ok
+test_reject_blocks_execution (test_engine.DemoTests.test_reject_blocks_execution) ... ok
+test_tamper_detected (test_engine.DemoTests.test_tamper_detected) ... ok
+test_unknown_id_rejected (test_engine.DemoTests.test_unknown_id_rejected) ... ok
+test_wrong_actor_blocked (test_engine.DemoTests.test_wrong_actor_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 1.972s
+
+OK

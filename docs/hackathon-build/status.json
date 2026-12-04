@@ -1,0 +1,20 @@
+{
+  "event": "Kiroween 2026",
+  "obtained_from": "Connected Devpost MCP + official user-supplied rules",
+  "as_of": "2026-11-13",
+  "deadline_utc": "2026-12-04T22:00:00Z",
+  "preferred_category": "Frankenstein (proposed)",
+  "registered_on_devpost": true,
+  "coai_devpost_project_identified": false,
+  "local_test_baseline": "120 tests PASS in local sandbox, 2026-11-13",
+  "kiro_native": "PENDING",
+  "public_source": "INCOMPLETE",
+  "public_app": "PENDING",
+  "youtube": "PENDING",
+  "submission": "NO_GO",
+  "product_name": "CorWeen AI",
+  "previous_working_name": "CoAi — The Human-Controlled Execution Firewall",
+  "brand_change_date": "2026-11-13",
+  "brand_scope": "Public product/docs and new Kiro spec; internal APIs unchanged",
+  "brand_origin_not_eligibility_evidence": true
+}

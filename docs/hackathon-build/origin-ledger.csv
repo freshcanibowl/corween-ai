@@ -1,0 +1,6 @@
+component,source_path,first_created_utc,source_origin,preexisting_material_used,license_or_permission,verification_reference,status
+managed-record-engine,aaf/managed_record.py,TO_VERIFY,TO_VERIFY,TO_VERIFY,TO_VERIFY,TO_VERIFY,PENDING
+mcp-server,aaf/mcp_server.py,TO_VERIFY,TO_VERIFY,TO_VERIFY,TO_VERIFY,TO_VERIFY,PENDING
+reviewer-ui,aaf/reviewer.py,TO_VERIFY,TO_VERIFY,TO_VERIFY,TO_VERIFY,TO_VERIFY,PENDING
+http-server,aaf/server.py,TO_VERIFY,TO_VERIFY,TO_VERIFY,TO_VERIFY,TO_VERIFY,PENDING
+kiro-artifacts,.kiro/,TO_VERIFY,TO_VERIFY,TO_VERIFY,TO_VERIFY,TO_VERIFY,PENDING
